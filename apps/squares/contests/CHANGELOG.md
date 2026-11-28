@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.11.3](https://github.com/maxmorhardt/maxhq/compare/squares-contests/2.11.2...squares-contests/2.11.3) (2026-11-28)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/maxmorhardt/maxhq/libs/go to v1.3.1 ([#287](https://github.com/maxmorhardt/maxhq/issues/287)) ([36ad00c](https://github.com/maxmorhardt/maxhq/commit/36ad00c360f641b833e90652a0570d464fb3455d))
+
 ## [2.11.2](https://github.com/maxmorhardt/maxhq/compare/squares-contests/2.11.1...squares-contests/2.11.2) (2026-11-28)
 
 
