@@ -15,7 +15,7 @@ import (
 )
 
 const (
-	PostgresImage = "postgres:17-alpine"
+	PostgresImage = "postgres:18-alpine"
 	RedisImage    = "valkey/valkey:9.1-alpine"
 
 	postgresDB       = "squares"
