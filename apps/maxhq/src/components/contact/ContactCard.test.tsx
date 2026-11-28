@@ -31,6 +31,6 @@ describe('ContactCard', () => {
   it('accepts a stagger delay', () => {
     const { container } = renderWithProviders(<ContactCard channel={channel} delay={2} />);
 
-    expect(container.firstElementChild).toHaveStyle({ transitionDelay: '200ms' });
+    expect(container.firstElementChild).toHaveStyle({ transitionDelay: '0.2s' });
   });
 });

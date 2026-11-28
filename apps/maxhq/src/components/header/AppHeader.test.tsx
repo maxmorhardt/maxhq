@@ -49,11 +49,12 @@ describe('AppHeader', () => {
     expect(localStorage.getItem(COLOR_SCHEME_STORAGE_KEY)).toBe('light');
   });
 
+  // jsdom lays out at desktop width, where the hidden menu button has no accessible name
   it('opens the mobile navigation menu', async () => {
     const user = userEvent.setup();
     renderWithProviders(<AppHeader />);
 
-    await user.click(screen.getByRole('button', { name: 'Open navigation' }));
+    await user.click(screen.getByLabelText('Open navigation'));
 
     const menu = await screen.findByRole('menu');
     expect(within(menu).getAllByRole('menuitem')).toHaveLength(5);
@@ -63,7 +64,7 @@ describe('AppHeader', () => {
     const user = userEvent.setup();
     renderWithProviders(<AppHeader />, { route: '/about' });
 
-    await user.click(screen.getByRole('button', { name: 'Open navigation' }));
+    await user.click(screen.getByLabelText('Open navigation'));
 
     const menu = await screen.findByRole('menu');
     const about = within(menu).getByRole('menuitem', { name: 'About' });

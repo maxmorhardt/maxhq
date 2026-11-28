@@ -15,6 +15,9 @@ import { useAuth } from 'react-oidc-context';
 
 const theme = createTheme();
 
+// jsdom lays out at 1024px, under the lg breakpoint, so the desktop nav is display none
+const desktop = { hidden: true };
+
 function renderHeader() {
   return render(
     <ThemeProvider theme={theme}>
@@ -59,13 +62,16 @@ describe('Header', () => {
 
   it('shows Home and Contests to signed-out visitors too', () => {
     renderHeader();
-    expect(screen.getByRole('link', { name: /^home$/i })).toHaveAttribute('href', '/');
-    expect(screen.getByRole('link', { name: /^contests$/i })).toHaveAttribute('href', '/contests');
+    expect(screen.getByRole('link', { name: /^home$/i, ...desktop })).toHaveAttribute('href', '/');
+    expect(screen.getByRole('link', { name: /^contests$/i, ...desktop })).toHaveAttribute(
+      'href',
+      '/contests'
+    );
   });
 
   it('asks a signed-out visitor to sign in from the create button', () => {
     renderHeader();
-    fireEvent.click(screen.getByRole('button', { name: /new contest/i }));
+    fireEvent.click(screen.getByRole('button', { name: /new contest/i, ...desktop }));
     expect(screen.getByRole('button', { name: /sign in with google/i })).toBeInTheDocument();
   });
 
@@ -78,7 +84,7 @@ describe('Header', () => {
     } as unknown as ReturnType<typeof useAuth>);
 
     renderHeader();
-    expect(screen.getByRole('link', { name: /^contests$/i })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /^contests$/i, ...desktop })).toBeInTheDocument();
   });
 
   it('links home from the brand name', () => {
@@ -89,7 +95,7 @@ describe('Header', () => {
 
   it('links to /learn-more from the desktop How to Play button', () => {
     renderHeader();
-    expect(screen.getByRole('link', { name: /how to play/i })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: /how to play/i, ...desktop })).toHaveAttribute(
       'href',
       '/learn-more'
     );
@@ -97,7 +103,7 @@ describe('Header', () => {
 
   it('links to the printable board from the nav', () => {
     renderHeader();
-    expect(screen.getByRole('link', { name: /printable/i })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: /printable/i, ...desktop })).toHaveAttribute(
       'href',
       '/printable-football-squares'
     );
@@ -105,7 +111,10 @@ describe('Header', () => {
 
   it('links to /contact from the desktop Contact button', () => {
     renderHeader();
-    expect(screen.getByRole('link', { name: /contact/i })).toHaveAttribute('href', '/contact');
+    expect(screen.getByRole('link', { name: /contact/i, ...desktop })).toHaveAttribute(
+      'href',
+      '/contact'
+    );
   });
 
   it('links to /contests from the desktop Contests button (authenticated)', () => {
@@ -117,7 +126,10 @@ describe('Header', () => {
     } as unknown as ReturnType<typeof useAuth>);
 
     renderHeader();
-    expect(screen.getByRole('link', { name: /^contests$/i })).toHaveAttribute('href', '/contests');
+    expect(screen.getByRole('link', { name: /^contests$/i, ...desktop })).toHaveAttribute(
+      'href',
+      '/contests'
+    );
   });
 
   it('disables the sign-in button while auth is loading', () => {

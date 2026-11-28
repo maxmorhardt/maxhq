@@ -104,8 +104,7 @@ func (s *redisRevocationStore) IsSessionRevoked(ctx context.Context, email strin
 func LowercaseSessionRevocations(ctx context.Context, client *redis.Client) (int, error) {
 	moved := 0
 	iter := client.Scan(ctx, 0, Key("revoked-session", "*"), 100).Iterator()
-	for iter.Next(ctx) {
-		key := iter.Val()
+	for key := range iter.Vals(ctx) {
 		lower := strings.ToLower(key)
 		if lower == key {
 			continue
