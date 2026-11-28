@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.11.2](https://github.com/maxmorhardt/maxhq/compare/squares-contests/2.11.1...squares-contests/2.11.2) (2026-11-28)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#276](https://github.com/maxmorhardt/maxhq/issues/276)) ([898ce82](https://github.com/maxmorhardt/maxhq/commit/898ce821581159fce70b515cb8c4abf1b8e34e4c))
+
 ## [2.11.1](https://github.com/maxmorhardt/maxhq/compare/squares-contests/2.11.0...squares-contests/2.11.1) (2026-11-17)
 
 

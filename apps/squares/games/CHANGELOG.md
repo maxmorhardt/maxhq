@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.9](https://github.com/maxmorhardt/maxhq/compare/squares-games/2.5.8...squares-games/2.5.9) (2026-11-28)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#276](https://github.com/maxmorhardt/maxhq/issues/276)) ([898ce82](https://github.com/maxmorhardt/maxhq/commit/898ce821581159fce70b515cb8c4abf1b8e34e4c))
+
 ## [2.5.8](https://github.com/maxmorhardt/maxhq/compare/squares-games/2.5.7...squares-games/2.5.8) (2026-11-15)
 
 

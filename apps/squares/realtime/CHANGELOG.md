@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.6.7](https://github.com/maxmorhardt/maxhq/compare/squares-realtime/2.6.6...squares-realtime/2.6.7) (2026-11-28)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#276](https://github.com/maxmorhardt/maxhq/issues/276)) ([898ce82](https://github.com/maxmorhardt/maxhq/commit/898ce821581159fce70b515cb8c4abf1b8e34e4c))
+
 ## [2.6.6](https://github.com/maxmorhardt/maxhq/compare/squares-realtime/2.6.5...squares-realtime/2.6.6) (2026-11-15)
 
 

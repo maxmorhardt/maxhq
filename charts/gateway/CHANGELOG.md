@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.2](https://github.com/maxmorhardt/maxhq/compare/gateway-chart/1.4.1...gateway-chart/1.4.2) (2026-11-28)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#276](https://github.com/maxmorhardt/maxhq/issues/276)) ([898ce82](https://github.com/maxmorhardt/maxhq/commit/898ce821581159fce70b515cb8c4abf1b8e34e4c))
+
 ## [1.4.1](https://github.com/maxmorhardt/maxhq/compare/gateway-chart/1.4.0...gateway-chart/1.4.1) (2026-11-18)
 
 
