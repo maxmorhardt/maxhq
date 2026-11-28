@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.9.3](https://github.com/maxmorhardt/maxhq/compare/maxhq/1.9.2...maxhq/1.9.3) (2026-11-28)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#276](https://github.com/maxmorhardt/maxhq/issues/276)) ([898ce82](https://github.com/maxmorhardt/maxhq/commit/898ce821581159fce70b515cb8c4abf1b8e34e4c))
+* **deps:** update nginx:1.31.9-alpine docker digest to fb46585 ([#279](https://github.com/maxmorhardt/maxhq/issues/279)) ([eba45a1](https://github.com/maxmorhardt/maxhq/commit/eba45a1cb0a88cf2f8fd3b00de248f402899c21d))
+
 ## [1.9.2](https://github.com/maxmorhardt/maxhq/compare/maxhq/1.9.1...maxhq/1.9.2) (2026-11-18)
 
 

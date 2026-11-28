@@ -1,17 +1,17 @@
 {
-  "apps/maxhq": "1.9.2",
-  "apps/squares/web": "2.14.2",
-  "apps/squares/games": "2.5.8",
-  "apps/squares/contests": "2.11.1",
-  "apps/squares/accounts": "1.6.2",
-  "apps/squares/realtime": "2.6.6",
+  "apps/maxhq": "1.9.3",
+  "apps/squares/web": "2.14.3",
+  "apps/squares/games": "2.5.9",
+  "apps/squares/contests": "2.11.2",
+  "apps/squares/accounts": "1.6.3",
+  "apps/squares/realtime": "2.6.7",
   "charts/maxhq": "1.1.3",
-  "charts/gateway": "1.4.1",
+  "charts/gateway": "1.4.2",
   "charts/squares": "1.1.3",
   "charts/squares-contests": "2.5.1",
   "charts/squares-games": "2.3.0",
   "charts/squares-accounts": "1.5.0",
   "charts/squares-realtime": "2.2.0",
   "charts/cloudflare-cidr": "1.2.0",
-  "libs/go": "1.3.0"
+  "libs/go": "1.3.1"
 }
