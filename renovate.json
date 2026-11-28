@@ -46,6 +46,16 @@
       ],
       "datasourceTemplate": "docker",
       "versioningTemplate": "docker"
+    },
+    {
+      "customType": "regex",
+      "description": "track the images the go test containers start, kept on the compose images",
+      "managerFilePatterns": ["/^libs/go/platform/testkit/containers\\.go$/"],
+      "matchStrings": [
+        "// renovate: image=(?<depName>\\S+)\\s+\\w+\\s*=\\s*\"[^\":]+:(?<currentValue>[^\"@]+)(?:@(?<currentDigest>sha256:[a-f0-9]+))?\""
+      ],
+      "datasourceTemplate": "docker",
+      "versioningTemplate": "docker"
     }
   ]
 }
