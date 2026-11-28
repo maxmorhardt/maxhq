@@ -1659,7 +1659,7 @@
             "type": "prometheus",
             "uid": "${datasource}"
           },
-          "expr": "time() - max((barman_cloud_cloudnative_pg_io_last_available_backup_timestamp{cluster=\"$cluster\"} or cnpg_collector_last_available_backup_timestamp{cluster=\"$cluster\"}) > 0)",
+          "expr": "time() - max(barman_cloud_cloudnative_pg_io_last_available_backup_timestamp{cluster=\"$cluster\"} > 0)",
           "instant": true,
           "legendFormat": "",
           "range": false,
