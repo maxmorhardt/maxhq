@@ -7,7 +7,8 @@ describe('ClusterDiagram', () => {
   it('describes the topology for assistive tech in both layouts', () => {
     renderWithProviders(<ClusterDiagram />);
 
-    const diagrams = screen.getAllByRole('img');
+    // only one layout is displayed at a given width
+    const diagrams = screen.getAllByRole('img', { hidden: true });
     expect(diagrams).toHaveLength(2);
     expect(diagrams[0]).toHaveAccessibleName(/Envoy Gateway/);
   });

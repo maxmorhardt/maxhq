@@ -44,7 +44,7 @@ describe('RevealSection', () => {
       </RevealSection>
     );
 
-    expect(screen.getByTestId('reveal')).toHaveStyle({ transitionDelay: '300ms' });
+    expect(screen.getByTestId('reveal')).toHaveStyle({ transitionDelay: '0.3s' });
   });
 
   it('applies caller styles alongside its own', () => {
