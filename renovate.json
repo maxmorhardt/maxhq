@@ -17,6 +17,13 @@
       "matchPackageNames": ["github.com/maxmorhardt/maxhq/libs/go"],
       "matchUpdateTypes": ["digest"],
       "enabled": false
+    },
+    {
+      "description": "the postgres major follows the dev cluster, bumped by hand with the gitops upgrade",
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["postgres"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
     }
   ],
   "customManagers": [
