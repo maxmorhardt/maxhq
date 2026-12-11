@@ -19,7 +19,7 @@ jobs:
       fail-fast: false
       matrix:
         module: [aws, cloudflare, dockerhub, github, grafana, tailscale]
-    uses: maxmorhardt/workflows/.github/workflows/cd-terraform.yml@4f18a591539579c8fc5ea0bf47fffe2400f1fdf5 # v1.0.5
+    uses: maxmorhardt/workflows/.github/workflows/cd-terraform.yml@31c76c1172f13bd12921b70ef2d424e198cd0a9c # v1.0.6
     with:
       repository: ${{ github.repository }}
       working_directory: infra/terraform/${{ matrix.module }}
@@ -36,7 +36,7 @@ jobs:
       fail-fast: false
       matrix:
         module: [aws, cloudflare, dockerhub, github, grafana, tailscale]
-    uses: maxmorhardt/workflows/.github/workflows/validate-terraform.yml@4f18a591539579c8fc5ea0bf47fffe2400f1fdf5 # v1.0.5
+    uses: maxmorhardt/workflows/.github/workflows/validate-terraform.yml@31c76c1172f13bd12921b70ef2d424e198cd0a9c # v1.0.6
     with:
       repository: ${{ github.repository }}
       working_directory: infra/terraform/${{ matrix.module }}

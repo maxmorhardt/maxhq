@@ -11,6 +11,6 @@ permissions:
 
 jobs:
   release-please:
-    uses: maxmorhardt/workflows/.github/workflows/release-please.yml@4f18a591539579c8fc5ea0bf47fffe2400f1fdf5 # v1.0.5
+    uses: maxmorhardt/workflows/.github/workflows/release-please.yml@31c76c1172f13bd12921b70ef2d424e198cd0a9c # v1.0.6
     secrets:
       release_please_token: ${{ secrets.RELEASE_PLEASE_TOKEN }}
