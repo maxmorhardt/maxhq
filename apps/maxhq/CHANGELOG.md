@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.9.4](https://github.com/maxmorhardt/maxhq/compare/maxhq/1.9.3...maxhq/1.9.4) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#293](https://github.com/maxmorhardt/maxhq/issues/293)) ([6f9935b](https://github.com/maxmorhardt/maxhq/commit/6f9935bb941361a8a3942f484a894798b2bccb48))
+
 ## [1.9.3](https://github.com/maxmorhardt/maxhq/compare/maxhq/1.9.2...maxhq/1.9.3) (2026-11-28)
 
 

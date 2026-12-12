@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.5](https://github.com/maxmorhardt/maxhq/compare/squares-accounts/1.6.4...squares-accounts/1.6.5) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#293](https://github.com/maxmorhardt/maxhq/issues/293)) ([6f9935b](https://github.com/maxmorhardt/maxhq/commit/6f9935bb941361a8a3942f484a894798b2bccb48))
+
 ## [1.6.4](https://github.com/maxmorhardt/maxhq/compare/squares-accounts/1.6.3...squares-accounts/1.6.4) (2026-11-28)
 
 
