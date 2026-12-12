@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.4](https://github.com/maxmorhardt/maxhq/compare/maxhq-chart/1.1.3...maxhq-chart/1.1.4) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#293](https://github.com/maxmorhardt/maxhq/issues/293)) ([6f9935b](https://github.com/maxmorhardt/maxhq/commit/6f9935bb941361a8a3942f484a894798b2bccb48))
+
 ## [1.1.3](https://github.com/maxmorhardt/maxhq/compare/maxhq-chart/1.1.2...maxhq-chart/1.1.3) (2026-11-18)
 
 
