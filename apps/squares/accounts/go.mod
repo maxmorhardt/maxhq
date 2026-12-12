@@ -1,6 +1,6 @@
 module github.com/maxmorhardt/maxhq/apps/squares/accounts
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/DATA-DOG/go-sqlmock v1.5.2
