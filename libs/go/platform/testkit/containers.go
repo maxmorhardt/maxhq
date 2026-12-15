@@ -18,7 +18,7 @@ const (
 	// renovate: image=postgres
 	PostgresImage = "postgres:18-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71"
 	// renovate: image=valkey/valkey
-	RedisImage = "valkey/valkey:9.2-alpine@sha256:89a978dab433c98ba6dfcd06cb94a8adb57ccc465306d35e4e03bd3ce5083b66"
+	RedisImage = "valkey/valkey:9.2-alpine@sha256:ae04a5023e8dcdcf6aee74542ca38e1e55769bad888e7b2fb99c232b6a63b21a"
 
 	postgresDB       = "squares"
 	postgresUser     = "test_user"
