@@ -16,7 +16,7 @@ import (
 
 const (
 	// renovate: image=postgres
-	PostgresImage = "postgres:18-alpine@sha256:160c9d77c84f677c94b26bd4756374f9e5a482a2d225b727776e4d8ad864bf58"
+	PostgresImage = "postgres:18-alpine@sha256:5a7b763f3942d5a6fb42d1d966db8b86de69dfb6ebe7a95670231bc110622a9d"
 	// renovate: image=valkey/valkey
 	RedisImage = "valkey/valkey:9.2-alpine@sha256:ae04a5023e8dcdcf6aee74542ca38e1e55769bad888e7b2fb99c232b6a63b21a"
 
