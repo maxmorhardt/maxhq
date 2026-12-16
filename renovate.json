@@ -3,6 +3,19 @@
   "extends": ["github>maxmorhardt/workflows//renovate/default.json"],
   "packageRules": [
     {
+      "description": "images a chart pins ship in its release, so they are runtime fixes",
+      "matchManagers": ["custom.regex"],
+      "matchFileNames": ["charts/**"],
+      "semanticCommitType": "fix"
+    },
+    {
+      "description": "and they ride the runtime pr",
+      "matchManagers": ["custom.regex"],
+      "matchFileNames": ["charts/**"],
+      "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
+      "groupName": "runtime dependencies"
+    },
+    {
       "description": "ship each libs/go release to every squares service right away, ahead of other updates when the hourly pr limit is hit, as a fix so release-please releases them",
       "matchManagers": ["gomod"],
       "matchPackageNames": ["github.com/maxmorhardt/maxhq/libs/go"],
