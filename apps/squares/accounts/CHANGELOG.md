@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.6.5](https://github.com/maxmorhardt/maxhq/compare/squares-accounts/1.6.4...squares-accounts/1.6.5) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#293](https://github.com/maxmorhardt/maxhq/issues/293)) ([6f9935b](https://github.com/maxmorhardt/maxhq/commit/6f9935bb941361a8a3942f484a894798b2bccb48))
+* **deps:** update go ([#301](https://github.com/maxmorhardt/maxhq/issues/301)) ([20a2dc3](https://github.com/maxmorhardt/maxhq/commit/20a2dc35c24ea2593a84c4713ffb812cc0280c8c))
+* **deps:** update module github.com/go-openapi/swag/yamlutils to v0.27.1 [security] ([#303](https://github.com/maxmorhardt/maxhq/issues/303)) ([b74d66d](https://github.com/maxmorhardt/maxhq/commit/b74d66ddfee425f238e957450adab683c1ff0f11))
+* **deps:** update module golang.org/x/net to v0.64.0 [security] ([#300](https://github.com/maxmorhardt/maxhq/issues/300)) ([885eddb](https://github.com/maxmorhardt/maxhq/commit/885eddbf4314e7745f82e553e4dbfb0b70d818dc))
+
 ## [1.6.4](https://github.com/maxmorhardt/maxhq/compare/squares-accounts/1.6.3...squares-accounts/1.6.4) (2026-11-28)
 
 

@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.14.4](https://github.com/maxmorhardt/maxhq/compare/squares/2.14.3...squares/2.14.4) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#293](https://github.com/maxmorhardt/maxhq/issues/293)) ([6f9935b](https://github.com/maxmorhardt/maxhq/commit/6f9935bb941361a8a3942f484a894798b2bccb48))
+* **deps:** update all non-major dependencies ([#306](https://github.com/maxmorhardt/maxhq/issues/306)) ([48f58da](https://github.com/maxmorhardt/maxhq/commit/48f58daf6e180d401dfc76596add62fba5a45f5a))
+* **deps:** update dependency @grafana/faro-web-sdk to v2.16.1 ([#317](https://github.com/maxmorhardt/maxhq/issues/317)) ([03b6b8e](https://github.com/maxmorhardt/maxhq/commit/03b6b8e80d910dbf8b3f8eb114070f584ed7e310))
+* **deps:** update runtime dependencies ([#313](https://github.com/maxmorhardt/maxhq/issues/313)) ([4addbdc](https://github.com/maxmorhardt/maxhq/commit/4addbdcc536698e238797280bd51e3f8cb81f559))
+
 ## [2.14.3](https://github.com/maxmorhardt/maxhq/compare/squares/2.14.2...squares/2.14.3) (2026-11-28)
 
 
