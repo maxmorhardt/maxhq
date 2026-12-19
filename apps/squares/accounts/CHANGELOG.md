@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.6](https://github.com/maxmorhardt/maxhq/compare/squares-accounts/1.6.5...squares-accounts/1.6.6) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/maxmorhardt/maxhq/libs/go to v1.3.2 ([#318](https://github.com/maxmorhardt/maxhq/issues/318)) ([c517d45](https://github.com/maxmorhardt/maxhq/commit/c517d45b40cff54997dccd09900f58cd6f3eb2e2))
+
 ## [1.6.5](https://github.com/maxmorhardt/maxhq/compare/squares-accounts/1.6.4...squares-accounts/1.6.5) (2026-12-17)
 
 
