@@ -117,7 +117,7 @@ metrics:
   image:
     name: nginx-exporter
     repository: nginx/nginx-prometheus-exporter
-    tag: 1.5.4@sha256:a29a3292b9b539cdc21fae4d7d143fa337341e5891fd619c328086850b85cfbc
+    tag: 1.5.5@sha256:11200f6b6b38eafa02976ef5b9685ed55e295c4352aa023e404614d37ffb6f90
     pullPolicy: IfNotPresent
     args:
       - '--nginx.scrape-uri=http://127.0.0.1:9000/metrics'
