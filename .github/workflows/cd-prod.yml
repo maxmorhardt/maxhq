@@ -58,7 +58,7 @@ jobs:
   promote:
     needs: parse
     if: needs.parse.outputs.kind == 'image'
-    uses: maxmorhardt/workflows/.github/workflows/cd-promote.yml@5c5a19b9ff061212528c9dc36780a15fd6b2b279 # v1.0.7
+    uses: maxmorhardt/workflows/.github/workflows/cd-promote.yml@767ba9b5ef2fcd34b6e23b30dc9481882e96695f # v1.0.8
     with:
       app_name: ${{ needs.parse.outputs.app }}
       path_filters: ${{ needs.parse.outputs.filters }}
@@ -69,7 +69,7 @@ jobs:
 
   image-deploy:
     needs: [parse, promote]
-    uses: maxmorhardt/workflows/.github/workflows/cd-argocd.yml@5c5a19b9ff061212528c9dc36780a15fd6b2b279 # v1.0.7
+    uses: maxmorhardt/workflows/.github/workflows/cd-argocd.yml@767ba9b5ef2fcd34b6e23b30dc9481882e96695f # v1.0.8
     with:
       environment: prod
       app: ${{ needs.parse.outputs.app }}
@@ -82,7 +82,7 @@ jobs:
   chart-publish:
     needs: parse
     if: needs.parse.outputs.kind == 'chart'
-    uses: maxmorhardt/workflows/.github/workflows/ci-helm.yml@5c5a19b9ff061212528c9dc36780a15fd6b2b279 # v1.0.7
+    uses: maxmorhardt/workflows/.github/workflows/ci-helm.yml@767ba9b5ef2fcd34b6e23b30dc9481882e96695f # v1.0.8
     with:
       repository: ${{ github.repository }}
       chart: charts/${{ needs.parse.outputs.app }}
@@ -90,7 +90,7 @@ jobs:
 
   chart-deploy:
     needs: [parse, chart-publish]
-    uses: maxmorhardt/workflows/.github/workflows/cd-argocd.yml@5c5a19b9ff061212528c9dc36780a15fd6b2b279 # v1.0.7
+    uses: maxmorhardt/workflows/.github/workflows/cd-argocd.yml@767ba9b5ef2fcd34b6e23b30dc9481882e96695f # v1.0.8
     with:
       environment: prod
       app: ${{ needs.parse.outputs.app }}
