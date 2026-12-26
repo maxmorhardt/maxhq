@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.3](https://github.com/maxmorhardt/maxhq/compare/libs/go/v1.3.2...libs/go/v1.3.3) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update runtime dependencies ([#329](https://github.com/maxmorhardt/maxhq/issues/329)) ([58af067](https://github.com/maxmorhardt/maxhq/commit/58af067d89c9f9860d9bdf17617a7db4a5df73a4))
+
 ## [1.3.2](https://github.com/maxmorhardt/maxhq/compare/libs/go/v1.3.1...libs/go/v1.3.2) (2026-12-17)
 
 

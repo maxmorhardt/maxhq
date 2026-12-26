@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.9.5](https://github.com/maxmorhardt/maxhq/compare/maxhq/1.9.4...maxhq/1.9.5) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @grafana/faro-web-sdk to v2.18.0 ([#326](https://github.com/maxmorhardt/maxhq/issues/326)) ([ecbc2d3](https://github.com/maxmorhardt/maxhq/commit/ecbc2d3f32597188626f70cf80ce077c82ed1819))
+* **deps:** update runtime dependencies ([#322](https://github.com/maxmorhardt/maxhq/issues/322)) ([9f556b2](https://github.com/maxmorhardt/maxhq/commit/9f556b2063b58e83a9df22ef7e85815a3366cd50))
+
 ## [1.9.4](https://github.com/maxmorhardt/maxhq/compare/maxhq/1.9.3...maxhq/1.9.4) (2026-12-17)
 
 
