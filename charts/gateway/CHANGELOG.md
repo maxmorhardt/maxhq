@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.4](https://github.com/maxmorhardt/maxhq/compare/gateway-chart/1.4.3...gateway-chart/1.4.4) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @grafana/faro-web-sdk to v2.18.0 ([#326](https://github.com/maxmorhardt/maxhq/issues/326)) ([ecbc2d3](https://github.com/maxmorhardt/maxhq/commit/ecbc2d3f32597188626f70cf80ce077c82ed1819))
+* **deps:** update runtime dependencies ([#322](https://github.com/maxmorhardt/maxhq/issues/322)) ([9f556b2](https://github.com/maxmorhardt/maxhq/commit/9f556b2063b58e83a9df22ef7e85815a3366cd50))
+
 ## [1.4.3](https://github.com/maxmorhardt/maxhq/compare/gateway-chart/1.4.2...gateway-chart/1.4.3) (2026-12-17)
 
 

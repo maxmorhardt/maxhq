@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.14.5](https://github.com/maxmorhardt/maxhq/compare/squares/2.14.4...squares/2.14.5) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @grafana/faro-web-sdk to v2.18.0 ([#326](https://github.com/maxmorhardt/maxhq/issues/326)) ([ecbc2d3](https://github.com/maxmorhardt/maxhq/commit/ecbc2d3f32597188626f70cf80ce077c82ed1819))
+* **deps:** update dependency @reduxjs/toolkit to v2.17.0 ([#335](https://github.com/maxmorhardt/maxhq/issues/335)) ([5c0a4d8](https://github.com/maxmorhardt/maxhq/commit/5c0a4d863cae46c8bb50c52f2f91ee6d97f7de74))
+* **deps:** update runtime dependencies ([#322](https://github.com/maxmorhardt/maxhq/issues/322)) ([9f556b2](https://github.com/maxmorhardt/maxhq/commit/9f556b2063b58e83a9df22ef7e85815a3366cd50))
+* **deps:** update runtime dependencies ([#329](https://github.com/maxmorhardt/maxhq/issues/329)) ([58af067](https://github.com/maxmorhardt/maxhq/commit/58af067d89c9f9860d9bdf17617a7db4a5df73a4))
+
 ## [2.14.4](https://github.com/maxmorhardt/maxhq/compare/squares/2.14.3...squares/2.14.4) (2026-12-17)
 
 
