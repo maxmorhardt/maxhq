@@ -6,6 +6,7 @@ locals {
         "pr-title / pr-title",
         "CI Complete",
       ]
+      require_codeql = true
       environments = {
         development = { approval = false }
         production  = { approval = true }
@@ -42,6 +43,7 @@ module "rulesets" {
 
   repository      = each.key
   required_checks = each.value.checks
+  require_codeql  = try(each.value.require_codeql, false)
   bypass_actors   = try(each.value.bypass_actors, [])
   immutable_tags  = try(each.value.immutable_tags, false)
 }

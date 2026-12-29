@@ -44,6 +44,15 @@ resource "github_repository_ruleset" "main" {
           integration_id = var.integration_id
         }
       }
+
+      # reported by GitHub Advanced Security, not Actions
+      dynamic "required_check" {
+        for_each = var.require_codeql ? [57789] : []
+        content {
+          context        = "CodeQL"
+          integration_id = required_check.value
+        }
+      }
     }
   }
 }

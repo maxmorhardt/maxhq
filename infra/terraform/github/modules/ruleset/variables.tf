@@ -8,6 +8,12 @@ variable "required_checks" {
   type        = list(string)
 }
 
+variable "require_codeql" {
+  description = "Require the CodeQL code scanning check"
+  type        = bool
+  default     = false
+}
+
 variable "strict" {
   description = "Require the branch to be up to date with the base before merging"
   type        = bool
