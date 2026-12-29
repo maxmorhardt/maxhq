@@ -48,7 +48,7 @@ on a running cluster is not supported; generate it once and keep it.
 ```yaml
 prod:
   profile: vps                 # pi | vps
-  k3s_version: v1.36.5+k3s1    # what new nodes install
+  k3s_version: v1.37.3+k3s1    # what new nodes install
   ssh_user: root               # optional, overrides SSH_USER
   lan_cidr: 10.0.0.0/24        # optional: trusted through the firewall
   open_ports: []               # optional: tcp ports open to anyone
