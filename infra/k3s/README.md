@@ -48,10 +48,11 @@ on a running cluster is not supported; generate it once and keep it.
 ```yaml
 prod:
   profile: vps                 # pi | vps
-  k3s_version: v1.36.5+k3s1    # what new nodes install
+  k3s_version: v1.37.3+k3s1    # what new nodes install
   ssh_user: root               # optional, overrides SSH_USER
   lan_cidr: 10.0.0.0/24        # optional: trusted through the firewall
   open_ports: []               # optional: tcp ports open to anyone
+  coredns_per_node: true       # optional: one CoreDNS pod per node instead of one in total
   nodes:
     - {name: prod-1, ip: 203.0.113.11, role: init}    # exactly one; creates etcd
     - {name: prod-2, ip: 203.0.113.12, role: server}  # control plane + etcd
@@ -90,6 +91,9 @@ Every step converges, so re-running `up` is how a changed inventory or a new nod
 
 Servers also get embedded etcd, secrets encryption at rest, Traefik disabled, and TLS SANs for
 the node and Tailscale names.
+
+With `coredns_per_node`, `up` then scales CoreDNS to one pod per inventory node and sets `kube-dns`
+to prefer the pod on the same node.
 
 ## Networking and firewall
 

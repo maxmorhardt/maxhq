@@ -14,6 +14,9 @@ from lib.settings import ClusterSecrets
 
 Connect = Callable[[Node], AbstractContextManager[Remote]]
 
+COREDNS_KUBECTL = "sudo k3s kubectl -n kube-system"
+COREDNS_ROUTING = '{"spec":{"trafficDistribution":"PreferSameNode"}}'
+
 log = logging.getLogger(__name__)
 
 
@@ -34,7 +37,17 @@ class ClusterBootstrap:
                     continue
                 join_url = join_url or self._init_tailnet().api_url
                 NodeBootstrap(self.cluster, node, remote, secrets, join_url).run()
+        if self.cluster.coredns_per_node:
+            self.spread_coredns()
         return self.fetch_kubeconfig()
+
+    def spread_coredns(self) -> None:
+        replicas = len(self.cluster.nodes)
+        with self._connect(self.cluster.init_node) as remote:
+            remote.run(f"{COREDNS_KUBECTL} wait --for=create deployment/coredns service/kube-dns --timeout=120s")
+            remote.run(f"{COREDNS_KUBECTL} scale deployment/coredns --replicas={replicas}")
+            remote.run(f"{COREDNS_KUBECTL} patch service kube-dns --type merge -p '{COREDNS_ROUTING}'")
+        log.info("coredns for %s set to %d replicas, one per node", self.cluster.name, replicas)
 
     def reset(self, name: str) -> None:
         node = self.cluster.node(name)

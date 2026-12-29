@@ -39,6 +39,7 @@ def test_join_order_is_init_then_servers_then_agents():
         ({"k3s_version": None}, "k3s_version is required"),
         ({"nodes": []}, "has no nodes"),
         ({"lan_cidr": "10.0.0.0/33"}, "not a valid CIDR"),
+        ({"coredns_per_node": "yes please"}, "coredns_per_node must be true or false"),
         ({"nodes": [{"name": "dev-1", "ip": "10.0.0.1", "role": "server"}]}, "exactly one init node, found 0"),
         ({"nodes": [{"name": "Dev_1", "ip": "10.0.0.1", "role": "init"}]}, "lowercase letters"),
         ({"nodes": [{"name": "dev-1", "ip": "not-an-ip", "role": "init"}]}, "must be an IP address"),
@@ -58,6 +59,11 @@ def test_lan_cidr_is_optional():
 
     assert cluster.profile == Profile.VPS
     assert cluster.lan_cidr is None
+
+
+@pytest.mark.parametrize(("overrides", "expected"), [({}, False), ({"coredns_per_node": True}, True)])
+def test_coredns_per_node_is_opt_in(overrides, expected):
+    assert parse_cluster("dev", spec(**overrides)).coredns_per_node is expected
 
 
 def test_unknown_node_name_is_an_error():

@@ -1,6 +1,7 @@
 dev:
   profile: pi
-  k3s_version: v1.36.5+k3s1
+  k3s_version: v1.37.4+k3s1
+  coredns_per_node: true
   lan_cidr: 10.0.0.0/24
   nodes:
     - {name: dev-1, ip: 10.0.0.186, role: init}
@@ -10,7 +11,8 @@ dev:
 
 prod:
   profile: vps
-  k3s_version: v1.36.5+k3s1
+  k3s_version: v1.37.3+k3s1
+  coredns_per_node: true
   ssh_user: root
   nodes:
     - {name: prod-1, ip: 203.0.113.11, role: init}
