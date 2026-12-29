@@ -46,6 +46,7 @@ class Cluster:
     ssh_user: str | None = None
     lan_cidr: str | None = None
     open_ports: tuple[int, ...] = ()
+    coredns_per_node: bool = False
 
     @property
     def init_node(self) -> Node:
@@ -86,6 +87,10 @@ def parse_cluster(name: str, spec: dict) -> Cluster:
 
     nodes = tuple(_parse_node(name, entry) for entry in spec.get("nodes") or [])
     lan_cidr = spec.get("lan_cidr")
+    coredns_per_node = spec.get("coredns_per_node", False)
+    if not isinstance(coredns_per_node, bool):
+        raise InventoryError(f"{name}.coredns_per_node must be true or false, got {coredns_per_node!r}")
+
     cluster = Cluster(
         name=name,
         profile=profile,
@@ -94,6 +99,7 @@ def parse_cluster(name: str, spec: dict) -> Cluster:
         ssh_user=spec.get("ssh_user"),
         lan_cidr=lan_cidr,
         open_ports=tuple(int(port) for port in spec.get("open_ports") or ()),
+        coredns_per_node=coredns_per_node,
     )
     _validate(cluster)
     return cluster

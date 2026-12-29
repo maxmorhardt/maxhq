@@ -37,7 +37,8 @@ class ClusterBootstrap:
                     continue
                 join_url = join_url or self._init_tailnet().api_url
                 NodeBootstrap(self.cluster, node, remote, secrets, join_url).run()
-        self.spread_coredns()
+        if self.cluster.coredns_per_node:
+            self.spread_coredns()
         return self.fetch_kubeconfig()
 
     def spread_coredns(self) -> None:

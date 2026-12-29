@@ -63,11 +63,17 @@ def test_up_can_target_a_single_node(recorder, tmp_path):
 
 @pytest.mark.parametrize("only", [None, "dev-3"])
 def test_up_runs_coredns_on_every_node_and_keeps_lookups_local(recorder, tmp_path, only):
-    ClusterBootstrap(make_cluster(), recorder.connect, tmp_path).up(SECRETS, only=only)
+    ClusterBootstrap(make_cluster(coredns_per_node=True), recorder.connect, tmp_path).up(SECRETS, only=only)
 
     init = recorder.remotes["dev-1"]
     assert init.ran("scale deployment/coredns --replicas=3")
     assert init.ran("""patch service kube-dns --type merge -p '{"spec":{"trafficDistribution":"PreferSameNode"}}'""")
+
+
+def test_up_leaves_coredns_alone_by_default(recorder, tmp_path):
+    ClusterBootstrap(make_cluster(), recorder.connect, tmp_path).up(SECRETS)
+
+    assert not recorder.remotes["dev-1"].ran("coredns")
 
 
 def test_joining_before_the_init_node_is_up_is_a_clear_error(recorder, tmp_path):
