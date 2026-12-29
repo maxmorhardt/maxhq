@@ -91,6 +91,9 @@ Every step converges, so re-running `up` is how a changed inventory or a new nod
 Servers also get embedded etcd, secrets encryption at rest, Traefik disabled, and TLS SANs for
 the node and Tailscale names.
 
+After the nodes, `up` scales CoreDNS to one pod per inventory node and sets `kube-dns` to prefer
+the pod on the same node.
+
 ## Networking and firewall
 
 Every node joins Tailscale with its cluster's tag, and k3s runs entirely on it: the node IP is
