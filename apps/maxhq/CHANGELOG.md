@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.9.5](https://github.com/maxmorhardt/maxhq/compare/maxhq/1.9.4...maxhq/1.9.5) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @grafana/faro-web-sdk to v2.18.0 ([#326](https://github.com/maxmorhardt/maxhq/issues/326)) ([ecbc2d3](https://github.com/maxmorhardt/maxhq/commit/ecbc2d3f32597188626f70cf80ce077c82ed1819))
+* **deps:** update fontsource monorepo to v6 ([#339](https://github.com/maxmorhardt/maxhq/issues/339)) ([6755265](https://github.com/maxmorhardt/maxhq/commit/6755265ab06ffd83722d150c5f2e392a50c06c70))
+* **deps:** update runtime dependencies ([#322](https://github.com/maxmorhardt/maxhq/issues/322)) ([9f556b2](https://github.com/maxmorhardt/maxhq/commit/9f556b2063b58e83a9df22ef7e85815a3366cd50))
+* **deps:** update runtime dependencies ([#337](https://github.com/maxmorhardt/maxhq/issues/337)) ([5b0190c](https://github.com/maxmorhardt/maxhq/commit/5b0190c39a0ba97f254651adad46332826838f3a))
+* **deps:** update runtime dependencies ([#348](https://github.com/maxmorhardt/maxhq/issues/348)) ([938918b](https://github.com/maxmorhardt/maxhq/commit/938918b6f23c4fa3d90504ffb387580478320906))
+
 ## [1.9.4](https://github.com/maxmorhardt/maxhq/compare/maxhq/1.9.3...maxhq/1.9.4) (2026-12-17)
 
 

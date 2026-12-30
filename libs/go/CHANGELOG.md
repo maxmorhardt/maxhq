@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.3.3](https://github.com/maxmorhardt/maxhq/compare/libs/go/v1.3.2...libs/go/v1.3.3) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/gin-gonic/gin to v1.13.0 ([#342](https://github.com/maxmorhardt/maxhq/issues/342)) ([30d26f9](https://github.com/maxmorhardt/maxhq/commit/30d26f906cd3f82bd4ba58f3e28ad3a2a51a5575))
+* **deps:** update runtime dependencies ([#329](https://github.com/maxmorhardt/maxhq/issues/329)) ([58af067](https://github.com/maxmorhardt/maxhq/commit/58af067d89c9f9860d9bdf17617a7db4a5df73a4))
+* **deps:** update runtime dependencies ([#337](https://github.com/maxmorhardt/maxhq/issues/337)) ([5b0190c](https://github.com/maxmorhardt/maxhq/commit/5b0190c39a0ba97f254651adad46332826838f3a))
+* **deps:** update runtime dependencies ([#347](https://github.com/maxmorhardt/maxhq/issues/347)) ([a4dbeb1](https://github.com/maxmorhardt/maxhq/commit/a4dbeb182081bde5234ff086f294eb90d38b181e))
+* **deps:** update runtime dependencies ([#348](https://github.com/maxmorhardt/maxhq/issues/348)) ([938918b](https://github.com/maxmorhardt/maxhq/commit/938918b6f23c4fa3d90504ffb387580478320906))
+
 ## [1.3.2](https://github.com/maxmorhardt/maxhq/compare/libs/go/v1.3.1...libs/go/v1.3.2) (2026-12-17)
 
 
