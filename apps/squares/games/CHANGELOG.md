@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.5.12](https://github.com/maxmorhardt/maxhq/compare/squares-games/2.5.11...squares-games/2.5.12) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/gin-gonic/gin to v1.13.0 ([#342](https://github.com/maxmorhardt/maxhq/issues/342)) ([30d26f9](https://github.com/maxmorhardt/maxhq/commit/30d26f906cd3f82bd4ba58f3e28ad3a2a51a5575))
+* **deps:** update module github.com/maxmorhardt/maxhq/libs/go to v1.3.2 ([#318](https://github.com/maxmorhardt/maxhq/issues/318)) ([c517d45](https://github.com/maxmorhardt/maxhq/commit/c517d45b40cff54997dccd09900f58cd6f3eb2e2))
+
 ## [2.5.11](https://github.com/maxmorhardt/maxhq/compare/squares-games/2.5.10...squares-games/2.5.11) (2026-12-17)
 
 
