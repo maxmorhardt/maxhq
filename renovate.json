@@ -4,29 +4,19 @@
   "packageRules": [
     {
       "description": "images a chart pins ship in its release, so they are runtime fixes",
-      "matchManagers": ["custom.regex"],
       "matchFileNames": ["charts/**"],
-      "semanticCommitType": "fix"
-    },
-    {
-      "description": "and they ride the runtime pr",
-      "matchManagers": ["custom.regex"],
-      "matchFileNames": ["charts/**"],
-      "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
+      "semanticCommitType": "fix",
       "groupName": "runtime dependencies"
     },
     {
-      "description": "ship each libs/go release to every squares service right away, ahead of other updates when the hourly pr limit is hit, as a fix so release-please releases them",
-      "matchManagers": ["gomod"],
+      "description": "ship each libs/go release to every squares service right away, ahead of other updates when the hourly pr limit is hit",
       "matchPackageNames": ["github.com/maxmorhardt/maxhq/libs/go"],
       "groupName": "libs/go",
       "minimumReleaseAge": "0 days",
-      "semanticCommitType": "fix",
       "prPriority": 10
     },
     {
       "description": "services move only between libs/go releases, never to an untagged commit",
-      "matchManagers": ["gomod"],
       "matchPackageNames": ["github.com/maxmorhardt/maxhq/libs/go"],
       "matchUpdateTypes": ["digest"],
       "enabled": false
@@ -40,16 +30,6 @@
     }
   ],
   "customManagers": [
-    {
-      "customType": "regex",
-      "description": "track each chart's appVersion against its app image",
-      "managerFilePatterns": ["/^charts/.+/Chart\\.ya?ml$/"],
-      "matchStrings": [
-        "# renovate: image=(?<depName>\\S+)\\s+appVersion:\\s*[\"']?(?<currentValue>[^\"'\\s]+)"
-      ],
-      "datasourceTemplate": "docker",
-      "versioningTemplate": "docker"
-    },
     {
       "customType": "regex",
       "description": "track image tags that charts pin in values.yaml",
