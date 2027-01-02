@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.14.6](https://github.com/maxmorhardt/maxhq/compare/squares/2.14.5...squares/2.14.6) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @marsidev/react-turnstile to v1.8.0 ([#355](https://github.com/maxmorhardt/maxhq/issues/355)) ([e5d2c96](https://github.com/maxmorhardt/maxhq/commit/e5d2c9607f86a35fab9842b129fcd7f5ab2634bf))
+
 ## [2.14.5](https://github.com/maxmorhardt/maxhq/compare/squares/2.14.4...squares/2.14.5) (2026-12-30)
 
 

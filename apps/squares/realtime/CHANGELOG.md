@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.6.11](https://github.com/maxmorhardt/maxhq/compare/squares-realtime/2.6.10...squares-realtime/2.6.11) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/maxmorhardt/maxhq/libs/go to v1.3.3 ([#349](https://github.com/maxmorhardt/maxhq/issues/349)) ([bc4f32a](https://github.com/maxmorhardt/maxhq/commit/bc4f32aba0bfa1343a9a50e2a61ada9fdc1d94a7))
+
 ## [2.6.10](https://github.com/maxmorhardt/maxhq/compare/squares-realtime/2.6.9...squares-realtime/2.6.10) (2026-12-30)
 
 
