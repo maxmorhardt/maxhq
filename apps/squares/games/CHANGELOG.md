@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.13](https://github.com/maxmorhardt/maxhq/compare/squares-games/2.5.12...squares-games/2.5.13) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/maxmorhardt/maxhq/libs/go to v1.3.3 ([#349](https://github.com/maxmorhardt/maxhq/issues/349)) ([bc4f32a](https://github.com/maxmorhardt/maxhq/commit/bc4f32aba0bfa1343a9a50e2a61ada9fdc1d94a7))
+
 ## [2.5.12](https://github.com/maxmorhardt/maxhq/compare/squares-games/2.5.11...squares-games/2.5.12) (2026-12-30)
 
 
